@@ -1,0 +1,14 @@
+langchain
+langchain-core
+langgraph
+langchain-groq
+pydantic
+razorpay
+fastapi
+uvicorn
+streamlit
+pandas
+python-dotenv
+requests
+pytest
+faker
